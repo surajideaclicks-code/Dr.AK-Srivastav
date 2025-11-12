@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qualifications - Dr. Arvind Kumar Srivastava</title>
+    
+    <link rel="icon" type="image/png" href="assets/img/Dr.Arvind_Logo_Transparent.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        #qualification {
+            background: var(--light);
+            padding: 4rem 2rem;
+        }
+
+        .qualification-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 2rem auto;
+        }
+
+        .qualification-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            padding: 2rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        .qualification-card:nth-child(1) { animation-delay: 0.1s; }
+        .qualification-card:nth-child(2) { animation-delay: 0.2s; }
+        .qualification-card:nth-child(3) { animation-delay: 0.3s; }
+        .qualification-card:nth-child(4) { animation-delay: 0.4s; }
+
+        .qualification-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .qualification-card h3 {
+            color: var(--primary);
+            margin-bottom: 0.6rem;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .qualification-card .institution {
+            color: var(--dark);
+            margin-bottom: 0.3rem;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        .qualification-card .year {
+            color: var(--accent);
+            font-weight: 600;
+            margin-top: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .qualification-card .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+        }
+
+        .academic-records {
+            max-width: 1000px;
+            margin: 3rem auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .academic-records h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+            text-align: center;
+        }
+
+        .academic-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        .academic-table th,
+        .academic-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .academic-table th {
+            background: var(--light);
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .academic-table tr:hover {
+            background: var(--light);
+        }
+
+        @media (max-width: 768px) {
+            .qualification-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .academic-table {
+                font-size: 0.85rem;
+            }
+
+            .academic-table th,
+            .academic-table td {
+                padding: 0.5rem;
+            }
+        }
+
+        /* Responsive Table Wrapper */
+.academic-records {
+  overflow-x: auto;          /* enables side scrolling when needed */
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Prevent table from stretching beyond screen */
+.academic-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1200px;          /* ensures nice layout on larger screens */
+}
+
+/* For mobile: make sure it doesn’t push page wider */
+@media (max-width: 768px) {
+  .academic-records {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  .academic-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .academic-table th, .academic-table td {
+    padding: 0.6rem 0.8rem;
+  }
+}
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo-link">
+                <img src="assets/img/Dr.Arvind_Logo_White-removebg-preview.png" alt="Dr. A.K. Srivastava Logo" class="logo-image">
+            </a>
+            
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <ul id="navMenu">
+                <li><a href="index.html#home" onclick="closeMenu()">Home</a></li>
+                
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">About <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="experience.html">Experience</a>
+                        <a href="expertise.html">Expertise</a>
+                        <a href="qualification.html">Qualification</a>
+                        <a href="patent.html">Patent</a>
+                        <a href="publications.html">Publications</a>
+                        <a href="awards.html">Lecture Awards</a>
+                    </div>
+                </li>
+                
+                <li><a href="index.html#services" onclick="closeMenu()">Services</a></li>
+                <li><a href="index.html#testimonials" onclick="closeMenu()">Testimonials</a></li>
+                <li><a href="index.html#contact" onclick="closeMenu()">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Qualification Section -->
+    <section id="qualification">
+        <div class="container">
+            <h2 class="section-title">Academic Qualifications</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem; color: #475569; font-size: 1.1rem;">
+                Distinguished academic credentials from premier medical institutions in India and abroad.
+            </p>
+
+            <!-- Main Qualifications -->
+            <div class="qualification-grid">
+                <div class="qualification-card">
+                    <h3>M.Ch. (Neurosurgery)</h3>
+                    <p class="institution">University of Delhi</p>
+                    <p class="institution">G.B. Pant Hospital, Maulana Azad Medical College, New Delhi</p>
+                    <p class="year">June 1991</p>
+                    <span class="badge">First Attempt</span>
+                </div>
+
+                <div class="qualification-card">
+                    <h3>M.S. (General Surgery)</h3>
+                    <p class="institution">University of Kanpur</p>
+                    <p class="institution">G.S.V.M. Medical College, Kanpur</p>
+                    <p class="year">May 1983</p>
+                    <span class="badge">First Attempt</span>
+                </div>
+
+                <div class="qualification-card">
+                    <h3>M.B.B.S.</h3>
+                    <p class="institution">University of Kanpur</p>
+                    <p class="institution">G.S.V.M. Medical College, Kanpur</p>
+                    <p class="year">February 1979</p>
+                    <span class="badge">All Subjects - First Attempt</span>
+                </div>
+
+                <div class="qualification-card">
+                    <h3>Specialized Training</h3>
+                    <p class="institution">Functional and Stereotactic Neurosurgery</p>
+                    <p class="institution">Amsterdam Medical University</p>
+                    <p class="year">Netherlands</p>
+                    <span class="badge">International Training</span>
+                </div>
+            </div>
+
+            <!-- Academic Records Table -->
+            <div class="academic-records">
+                <h3>Complete Academic Records</h3>
+                <table class="academic-table">
+                    <thead>
+                        <tr>
+                            <th>Examination</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                            <th>Division/Percentage</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>High School</strong></td>
+                            <td>Govt. Jubilee Intermediate College, Gorakhpur</td>
+                            <td>1971</td>
+                            <td>1st Division (75%) with Honours</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Intermediate</strong></td>
+                            <td>Govt. Jubilee Intermediate College, Gorakhpur</td>
+                            <td>1973</td>
+                            <td>1st Division (65%)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>M.B.B.S.</strong></td>
+                            <td>G.S.V.M. Medical College, Kanpur</td>
+                            <td>1979</td>
+                            <td>All Subjects - 1st Attempt</td>
+                        </tr>
+                        <tr>
+                            <td><strong>M.S. (General Surgery)</strong></td>
+                            <td>G.S.V.M. Medical College, Kanpur</td>
+                            <td>1983</td>
+                            <td>1st Attempt</td>
+                        </tr>
+                        <tr>
+                            <td><strong>M.Ch. (Neurosurgery)</strong></td>
+                            <td>G.B. Pant Hospital, Maulana Azad Medical College, University of Delhi</td>
+                            <td>1991</td>
+                            <td>1st Attempt</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Registration Details -->
+            <div class="academic-records">
+                <h3>Professional Registration</h3>
+                <div style="text-align: center; padding: 1rem;">
+                    <p style="font-size: 1.2rem; color: var(--dark); margin-bottom: 0.5rem;">
+                        <strong>Delhi Medical Council</strong>
+                    </p>
+                    <p style="font-size: 1.5rem; color: var(--primary); font-weight: 600;">
+                        Registration No: 6394
+                    </p>
+                    <p style="color: #64748b; margin-top: 0.5rem;">
+                        Permanent Registration
+                    </p>
+                </div>
+            </div>
+
+            <!-- Scholarships -->
+            <div class="academic-records">
+                <h3>Academic Scholarships & Honors</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; padding: 1rem;">
+                    <div style="padding: 1rem; background: var(--light); border-radius: 8px; text-align: center;">
+                        <i class="fas fa-trophy" style="font-size: 2rem; color: var(--accent); margin-bottom: 0.5rem;"></i>
+                        <h4 style="color: var(--primary); margin-bottom: 0.3rem;">Merit Scholarship</h4>
+                        <p style="color: #64748b;">Class IX & X</p>
+                    </div>
+                    <div style="padding: 1rem; background: var(--light); border-radius: 8px; text-align: center;">
+                        <i class="fas fa-medal" style="font-size: 2rem; color: var(--accent); margin-bottom: 0.5rem;"></i>
+                        <h4 style="color: var(--primary); margin-bottom: 0.3rem;">National Merit Scholarship</h4>
+                        <p style="color: #64748b;">Class XI & XII</p>
+                    </div>
+                    <div style="padding: 1rem; background: var(--light); border-radius: 8px; text-align: center;">
+                        <i class="fas fa-award" style="font-size: 2rem; color: var(--accent); margin-bottom: 0.5rem;"></i>
+                        <h4 style="color: var(--primary); margin-bottom: 0.3rem;">National Merit Scholarship</h4>
+                        <p style="color: #64748b;">M.B.B.S (4.5 years)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+     
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Dr. Arvind Kumar Srivastava. All rights reserved.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem; opacity: 0.8;">
+                <a href="https://www.ideaclicks.in/" target="_blank" style="color: white; text-decoration: none;">
+                    Created by IdeaClicks<sup>®</sup>
+                </a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:+918447034425">
+            <img src="assets/img/call.png" alt="Call Button">
+        </a>
+        <a href="https://wa.me/918447034425" target="_blank">
+            <img src="assets/img/whatsapp.png" alt="WhatsApp Button">
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
